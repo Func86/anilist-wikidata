@@ -5931,14 +5931,6 @@
 			"+zh-hans": "暗黑神传承 武神"
 		}
 	},
-	"1245": {
-		"dateModified": "2024-10-18T10:37:37Z",
-		"title": {
-			"zh": "支配者的黃昏 TWILIGHT OF THE DARK MASTER",
-			"zh-cn": "支配者的黄昏 TWILIGHT OF THE DARK MASTER",
-			"zh-hant": "支配者の黃昏 TWILIGHT OF THE DARK MASTER"
-		}
-	},
 	"1249": {
 		"dateModified": "2025-01-05T18:25:38Z",
 		"title": {
@@ -43883,9 +43875,10 @@
 		}
 	},
 	"30352": {
-		"dateModified": "2025-06-13T15:23:06Z",
+		"dateModified": "2026-12-10T14:38:31Z",
 		"title": {
 			"zh": "機動戰士GUNDAM 天空的學校",
+			"zh-hk": "機動戰士高達 天空的學校",
 			"+zh-hans": "机动战士GUNDAM 天空的学校"
 		}
 	},
@@ -54483,9 +54476,10 @@
 		}
 	},
 	"52122": {
-		"dateModified": "2025-06-13T14:01:15Z",
+		"dateModified": "2026-12-10T14:39:48Z",
 		"title": {
 			"zh": "機動戰士鋼彈 MSV-R 強尼·萊汀的歸來",
+			"zh-hk": "機動戰士高達 MSV-R 尊尼·萊登的歸來",
 			"+zh-hans": "机动战士钢弹 MSV-R 强尼·莱汀的归来"
 		}
 	},
@@ -61847,6 +61841,14 @@
 		"title": {
 			"zh": "黑色推銷員",
 			"+zh-hans": "黑色推销员"
+		}
+	},
+	"93678": {
+		"dateModified": "2026-12-10T14:39:02Z",
+		"title": {
+			"zh": "機動戰士GUNDAM KATANA",
+			"zh-hk": "機動戰士高達 KATANA",
+			"+zh-hans": "机动战士GUNDAM KATANA"
 		}
 	},
 	"93773": {
