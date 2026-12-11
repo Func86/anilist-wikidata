@@ -6437,12 +6437,6 @@
 			"zh-hans": "长腿叔叔"
 		}
 	},
-	"1382": {
-		"dateModified": "2025-04-21T07:48:02Z",
-		"title": {
-			"zh": "勇者王ガオガイガーFINAL GRAND GLORIOUS GATHERING"
-		}
-	},
 	"1384": {
 		"dateModified": "2025-06-13T15:24:16Z",
 		"title": {
@@ -13991,6 +13985,12 @@
 			"zh-hans": "巨兽王",
 			"zh-hant": "巨獸王",
 			"zh-hk": "太空保衛團"
+		}
+	},
+	"4416": {
+		"dateModified": "2026-12-11T21:38:53Z",
+		"title": {
+			"zh": "勇者王ガオガイガーFINAL GRAND GLORIOUS GATHERING"
 		}
 	},
 	"4427": {
