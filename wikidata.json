@@ -5939,6 +5939,14 @@
 			"+zh-hans": "暗黑神传承 武神"
 		}
 	},
+	"1245": {
+		"dateModified": "2026-12-14T18:22:44Z",
+		"title": {
+			"zh": "支配者的黃昏 TWILIGHT OF THE DARK MASTER",
+			"zh-cn": "支配者的黄昏 TWILIGHT OF THE DARK MASTER",
+			"zh-hant": "支配者の黃昏 TWILIGHT OF THE DARK MASTER"
+		}
+	},
 	"1249": {
 		"dateModified": "2025-01-05T18:25:38Z",
 		"title": {
@@ -50806,6 +50814,14 @@
 			"zh-cn": "黑塔利亚 Axis Powers"
 		}
 	},
+	"38900": {
+		"dateModified": "2026-12-14T18:22:44Z",
+		"title": {
+			"zh": "支配者的黃昏 TWILIGHT OF THE DARK MASTER",
+			"zh-cn": "支配者的黄昏 TWILIGHT OF THE DARK MASTER",
+			"zh-hant": "支配者の黃昏 TWILIGHT OF THE DARK MASTER"
+		}
+	},
 	"38919": {
 		"dateModified": "2026-12-02T06:30:24Z",
 		"title": {
@@ -53541,6 +53557,13 @@
 		"dateModified": "2026-12-02T04:55:06Z",
 		"title": {
 			"zh": "Vamp!"
+		}
+	},
+	"46736": {
+		"dateModified": "2026-12-14T18:17:26Z",
+		"title": {
+			"zh": "攝影急先鋒",
+			"+zh-hans": "摄影急先锋"
 		}
 	},
 	"46754": {
@@ -57846,6 +57869,12 @@
 		"title": {
 			"zh": "AKB48殺人事件",
 			"+zh-hans": "AKB48杀人事件"
+		}
+	},
+	"71249": {
+		"dateModified": "2026-12-14T18:16:33Z",
+		"title": {
+			"zh": "Rescue ME!"
 		}
 	},
 	"71313": {
@@ -72751,6 +72780,13 @@
 		"dateModified": "2025-01-05T10:08:51Z",
 		"title": {
 			"zh": "One Night Morning"
+		}
+	},
+	"135644": {
+		"dateModified": "2026-12-14T18:13:21Z",
+		"title": {
+			"zh": "走投無路危險爺爺",
+			"+zh-hans": "走投无路危险爷爷"
 		}
 	},
 	"135723": {
