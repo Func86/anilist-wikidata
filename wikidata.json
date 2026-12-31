@@ -6228,6 +6228,14 @@
 			"+zh-hant": "銀河鐵道999"
 		}
 	},
+	"1302": {
+		"dateModified": "2026-08-22T21:01:34Z",
+		"page": "银河铁道999",
+		"pageId": "33481",
+		"title": {
+			"en": "Adieu Galaxy Express 999"
+		}
+	},
 	"1303": {
 		"dateModified": "2025-05-21T16:16:24Z",
 		"title": {
@@ -6961,7 +6969,9 @@
 		}
 	},
 	"1491": {
-		"dateModified": "2025-01-24T11:47:33Z",
+		"dateModified": "2026-12-28T07:52:12Z",
+		"page": "银河铁道999",
+		"pageId": "33481",
 		"title": {
 			"zh": "銀河鐵道999",
 			"+zh-hans": "银河铁道999"
@@ -12840,7 +12850,9 @@
 		}
 	},
 	"3602": {
-		"dateModified": "2025-11-02T09:51:58Z",
+		"dateModified": "2026-06-30T18:39:48Z",
+		"page": "银河铁道999",
+		"pageId": "33481",
 		"title": {
 			"zh": "銀河鐵道999 Galaxy Express Eternal Fantasy",
 			"+zh-hans": "银河铁道999 Galaxy Express Eternal Fantasy"
@@ -16356,7 +16368,9 @@
 		}
 	},
 	"6653": {
-		"dateModified": "2025-11-02T10:03:19Z",
+		"dateModified": "2026-02-18T08:35:34Z",
+		"page": "银河铁道999",
+		"pageId": "33481",
 		"title": {
 			"zh": "银河铁道999：玻璃克莱尔",
 			"+zh-hant": "銀河鐵道999：玻璃克萊爾"

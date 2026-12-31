@@ -5395,6 +5395,13 @@
 			"zh-hant": "銀河鐵道999"
 		}
 	},
+	"1302": {
+		"page": "银河铁道999",
+		"pageId": "33481",
+		"title": {
+			"en": "Adieu Galaxy Express 999"
+		}
+	},
 	"1303": {
 		"title": {
 			"zh": "黑客帝国动画版",
@@ -6037,6 +6044,8 @@
 		}
 	},
 	"1491": {
+		"page": "银河铁道999",
+		"pageId": "33481",
 		"title": {
 			"zh": "銀河鐵道999",
 			"zh-hans": "银河铁道999"
@@ -11107,6 +11116,8 @@
 		}
 	},
 	"3602": {
+		"page": "银河铁道999",
+		"pageId": "33481",
 		"title": {
 			"zh": "銀河鐵道999 Galaxy Express Eternal Fantasy",
 			"zh-hans": "银河铁道999 Galaxy Express Eternal Fantasy"
@@ -14140,6 +14151,8 @@
 		}
 	},
 	"6653": {
+		"page": "银河铁道999",
+		"pageId": "33481",
 		"title": {
 			"zh": "银河铁道999：玻璃克莱尔",
 			"zh-hant": "銀河鐵道999：玻璃克萊爾"
